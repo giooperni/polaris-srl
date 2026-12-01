@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <meta name="google-site-verification" content="taK5VGkBeop7qz3soEvjzLk3Em3OZ2we82bAVttxGtU">
-  <meta name="description" content="Polaris S.r.l. offre servizi integrati per le imprese e collabora con GigAllarmi per le soluzioni di sicurezza.">
+  <meta name="description" content="Polaris S.r.l. offre servizi integrati per le imprese e collabora con GIG ALLARMI per le soluzioni di sicurezza.">
   <meta property="og:locale" content="it_IT">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Polaris S.r.l. | Servizi integrati e collaborazione con GigAllarmi">
-  <meta property="og:description" content="Polaris S.r.l. offre servizi integrati per le imprese e collabora con GigAllarmi per le soluzioni di sicurezza.">
-  <title>Polaris S.r.l. | Servizi integrati e collaborazione con GigAllarmi</title>
+  <meta property="og:title" content="Polaris S.r.l. | Servizi integrati e collaborazione con GIG ALLARMI">
+  <meta property="og:description" content="Polaris S.r.l. offre servizi integrati per le imprese e collabora con GIG ALLARMI per le soluzioni di sicurezza.">
+  <title>Polaris S.r.l. | Servizi integrati e collaborazione con GIG ALLARMI</title>
   <style>
     :root {
       color-scheme: light;
@@ -265,6 +265,33 @@
     .approach-note span { display: block; margin-bottom: 12px; color: #a9d1ff; font-size: .72rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
     .approach-note p { margin: 0; font-size: 1.06rem; font-weight: 600; line-height: 1.5; }
     .approach-note .button { margin-top: 21px; }
+    .story-grid { display: grid; grid-template-columns: .82fr 1.18fr; align-items: center; gap: 58px; }
+    .story-visual {
+      min-height: 300px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      padding: 30px;
+      color: white;
+      background: linear-gradient(145deg, #173a68, #1767d2);
+      border-radius: 28px;
+    }
+    .story-visual::before, .story-visual::after {
+      position: absolute;
+      content: "";
+      border: 1px solid rgb(255 255 255 / 17%);
+      border-radius: 50%;
+    }
+    .story-visual::before { width: 290px; height: 290px; right: -120px; bottom: -155px; box-shadow: 0 0 0 36px rgb(255 255 255 / 3%); }
+    .story-visual::after { width: 190px; height: 190px; right: -70px; bottom: -105px; }
+    .story-visual-label, .story-visual strong { position: relative; z-index: 1; }
+    .story-visual-label { color: #b7d9ff; font-size: .72rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+    .story-visual strong { max-width: 290px; font-size: clamp(2.25rem, 4vw, 3.5rem); line-height: 1.04; letter-spacing: -.05em; }
+    .story-copy h2 { margin: 13px 0 18px; font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.12; letter-spacing: -.045em; }
+    .story-copy p { color: var(--muted); }
+    .story-copy p:last-child { margin-bottom: 0; }
     .partnership {
       padding: 82px 0;
       color: white;
@@ -389,6 +416,7 @@
       .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .service-card, .service-card:nth-child(4), .service-card:nth-child(5) { grid-column: span 1; }
       .approach-grid { grid-template-columns: 1fr; gap: 28px; }
+      .story-grid { grid-template-columns: 1fr; gap: 28px; }
       .partnership-grid { grid-template-columns: 1fr; gap: 28px; }
       .contact-grid { grid-template-columns: 1fr; gap: 28px; }
     }
@@ -399,6 +427,7 @@
       .nav-links { gap: 8px; }
       .nav-links a { font-size: .7rem; }
       .nav-links .company-nav { display: none; }
+      .nav-links .story-nav { display: none; }
       .nav-links .partner-nav { display: none; }
       .nav-links .nav-cta { padding: 8px 10px; }
       .hero { padding: 42px 0 52px; }
@@ -432,6 +461,7 @@
       <div class="nav-links">
         <a href="#servizi">Servizi</a>
         <a class="company-nav" href="#azienda">Azienda</a>
+        <a class="story-nav" href="#storia">La storia</a>
         <a class="partner-nav" href="#collaborazione">Collaborazione</a>
         <a class="nav-cta" href="#contatti">Contattaci <span aria-hidden="true">↗</span></a>
       </div>
@@ -444,7 +474,7 @@
         <div>
           <span class="eyebrow">Polaris S.r.l.</span>
           <h1>Servizi integrati<br><em>per le imprese.</em></h1>
-          <p class="hero-copy">Polaris S.r.l. offre logistica integrata, pulizie professionali, portierato, servizi fiduciari e manutenzione del verde. Per i sistemi di sicurezza collabora con GigAllarmi.</p>
+          <p class="hero-copy">Polaris S.r.l. offre logistica integrata, pulizie professionali, portierato, servizi fiduciari e manutenzione del verde. Per i sistemi di sicurezza collabora con GIG ALLARMI.</p>
           <div class="actions">
             <a class="button" href="#servizi">Scopri i servizi <span aria-hidden="true">→</span></a>
             <a class="button secondary" href="#collaborazione">Scopri la collaborazione</a>
@@ -462,7 +492,7 @@
               <li><span class="hero-service-number">04</span><span class="hero-service-name">Servizi fiduciari</span><span class="hero-service-arrow" aria-hidden="true">↗</span></li>
               <li><span class="hero-service-number">05</span><span class="hero-service-name">Manutenzione del verde</span><span class="hero-service-arrow" aria-hidden="true">↗</span></li>
             </ul>
-            <div class="showcase-caption"><span>Servizi per le imprese</span><span>In collaborazione con GigAllarmi</span></div>
+            <div class="showcase-caption"><span>Servizi per le imprese</span><span>In collaborazione con GIG ALLARMI</span></div>
           </div>
         </div>
       </div>
@@ -531,25 +561,40 @@
       </div>
     </section>
 
+    <section class="section section-white" id="storia">
+      <div class="story-grid wrap">
+        <div class="story-visual">
+          <span class="story-visual-label">La storia di Polaris</span>
+          <strong>Servizi diversi.<br>Una visione comune.</strong>
+        </div>
+        <article class="story-copy">
+          <span class="eyebrow">Un progetto per le imprese</span>
+          <h2>Una proposta costruita intorno alle esigenze quotidiane.</h2>
+          <p>La storia di Polaris parte da un’idea concreta: semplificare la gestione degli ambienti e delle attività aziendali, mettendo in relazione servizi di supporto diversi tra loro.</p>
+          <p>Da questa visione prende forma un’offerta che comprende logistica integrata, pulizie professionali, portierato, servizi fiduciari e manutenzione del verde. Ambiti distinti, uniti dall’obiettivo di supportare l’organizzazione e la cura degli spazi di lavoro.</p>
+        </article>
+      </div>
+    </section>
+
     <section class="partnership" id="collaborazione">
       <div class="partnership-grid wrap">
         <article class="partnership-copy">
           <span class="eyebrow">Collaborazione</span>
           <h2>Servizi integrati.<br>Più attenzione alla sicurezza.</h2>
-          <p>Polaris collabora con GigAllarmi: i servizi per le imprese di Polaris si affiancano alle competenze di GigAllarmi nella progettazione, installazione e assistenza di sistemi di allarme, videosorveglianza, controllo accessi e antincendio.</p>
+          <p>Polaris collabora con GIG ALLARMI: i servizi per le imprese di Polaris si affiancano alle competenze di GIG ALLARMI nella progettazione, installazione e assistenza di sistemi di allarme, videosorveglianza, controllo accessi e antincendio.</p>
         </article>
-        <aside class="partner-card" aria-label="Polaris collabora con GigAllarmi">
+        <aside class="partner-card" aria-label="Polaris collabora con GIG ALLARMI">
           <span class="partner-card-label">Competenze complementari</span>
           <div class="partner-lockup">
             <span class="partner-brand"><strong>POLARIS</strong><small>Servizi integrati</small></span>
             <span class="partner-cross" aria-hidden="true">×</span>
-            <a class="partner-brand" href="https://gigallarmi.it/" target="_blank" rel="noopener noreferrer" aria-label="Visita il sito di GigAllarmi">
-              <strong>GIGA ALLARMI</strong><small>Sistemi di sicurezza</small>
+            <a class="partner-brand" href="https://gigallarmi.it/" target="_blank" rel="noopener noreferrer" aria-label="Visita il sito di GIG ALLARMI">
+              <strong>GIG ALLARMI</strong><small>Sistemi di sicurezza</small>
             </a>
           </div>
           <hr class="partner-divider">
           <p>Due ambiti che dialogano per offrire alle aziende un riferimento in più per le proprie esigenze.</p>
-          <a class="button" href="https://gigallarmi.it/" target="_blank" rel="noopener noreferrer">Visita GigAllarmi <span aria-hidden="true">↗</span></a>
+          <a class="button" href="https://gigallarmi.it/" target="_blank" rel="noopener noreferrer">Visita GIG ALLARMI <span aria-hidden="true">↗</span></a>
         </aside>
       </div>
     </section>
