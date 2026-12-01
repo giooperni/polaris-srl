@@ -110,6 +110,8 @@
       align-items: center;
       gap: 58px;
     }
+    .hero h2 { max-width: 650px; margin: 20px 0; color: white; font-size: clamp(2.7rem, 5.3vw, 4.7rem); line-height: 1.06; letter-spacing: -.055em; }
+    .hero h2 em { color: #9dcaff; font-style: normal; }
     .hero .eyebrow { color: #a9d1ff; }
     .eyebrow {
       display: inline-flex;
@@ -289,7 +291,7 @@
     .story-visual-label, .story-visual strong { position: relative; z-index: 1; }
     .story-visual-label { color: #b7d9ff; font-size: .72rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
     .story-visual strong { max-width: 290px; font-size: clamp(2.25rem, 4vw, 3.5rem); line-height: 1.04; letter-spacing: -.05em; }
-    .story-copy h2 { margin: 13px 0 18px; font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.12; letter-spacing: -.045em; }
+    .story-copy h1 { max-width: none; margin: 13px 0 18px; color: var(--ink); font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.12; letter-spacing: -.045em; }
     .story-copy p { color: var(--muted); }
     .story-copy p:last-child { margin-bottom: 0; }
     .partnership {
@@ -469,11 +471,26 @@
   </header>
 
   <main>
+    <section class="section section-white" id="storia">
+      <div class="story-grid wrap">
+        <div class="story-visual">
+          <span class="story-visual-label">La storia di Polaris</span>
+          <strong>Servizi diversi.<br>Una visione comune.</strong>
+        </div>
+        <article class="story-copy">
+          <span class="eyebrow">Un progetto per le imprese</span>
+          <h1>Una proposta costruita intorno alle esigenze quotidiane.</h1>
+          <p>La storia di Polaris parte da un’idea concreta: semplificare la gestione degli ambienti e delle attività aziendali, mettendo in relazione servizi di supporto diversi tra loro.</p>
+          <p>Da questa visione prende forma un’offerta che comprende logistica integrata, pulizie professionali, portierato, servizi fiduciari e manutenzione del verde. Ambiti distinti, uniti dall’obiettivo di supportare l’organizzazione e la cura degli spazi di lavoro.</p>
+        </article>
+      </div>
+    </section>
+
     <section class="hero" id="inizio">
       <div class="hero-grid wrap">
         <div>
           <span class="eyebrow">Polaris S.r.l.</span>
-          <h1>Servizi integrati<br><em>per le imprese.</em></h1>
+          <h2>Servizi integrati<br><em>per le imprese.</em></h2>
           <p class="hero-copy">Polaris S.r.l. offre logistica integrata, pulizie professionali, portierato, servizi fiduciari e manutenzione del verde. Per i sistemi di sicurezza collabora con GIG ALLARMI.</p>
           <div class="actions">
             <a class="button" href="#servizi">Scopri i servizi <span aria-hidden="true">→</span></a>
@@ -498,20 +515,7 @@
       </div>
     </section>
 
-<section class="section section-white" id="storia">
-      <div class="story-grid wrap">
-        <div class="story-visual">
-          <span class="story-visual-label">La storia di Polaris</span>
-          <strong>Servizi diversi.<br>Una visione comune.</strong>
-        </div>
-        <article class="story-copy">
-          <span class="eyebrow">Un progetto per le imprese</span>
-          <h2>Una proposta costruita intorno alle esigenze quotidiane.</h2>
-          <p>La storia di Polaris parte da un’idea concreta: semplificare la gestione degli ambienti e delle attività aziendali, mettendo in relazione servizi di supporto diversi tra loro.</p>
-          <p>Da questa visione prende forma un’offerta che comprende logistica integrata, pulizie professionali, portierato, servizi fiduciari e manutenzione del verde. Ambiti distinti, uniti dall’obiettivo di supportare l’organizzazione e la cura degli spazi di lavoro.</p>
-        </article>
-      </div>
-    </section>
+
 
     <section class="section section-white" id="azienda">
       <div class="approach-grid wrap">
